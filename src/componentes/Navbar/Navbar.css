@@ -1,0 +1,138 @@
+.navbar__container::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(45, 27, 105, 0.4); 
+}
+
+.navbar{
+    position: relative;
+    min-height: 100vh;
+    color: white;
+    overflow: hidden;
+}
+
+.navbar__container{
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.navbar__container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    image-rendering: pixelated;
+    text-align: center;
+    object-position: left center;
+}
+
+.navbar__present{
+    position: absolute;
+    top: 50%;
+    left: 50px;
+    transform: translateY(-60%);
+    z-index: 1;
+    text-align: center;
+}
+
+.navbar__present h1{
+    font-size: 3rem;
+    margin: 0;
+    font-family: 'Fredoka', sans-serif;
+    text-align: center;
+}
+
+.navbar__present p{
+    font-size: 20px;
+    text-align: center;
+}
+
+.btn__cv{
+    color: #2d1b69;
+    text-decoration: none;
+    background-color: white;
+    padding: 15px;
+    border-radius: 999px;
+    text-align: center;
+    margin: 18px;
+    display: inline-block;
+    margin-left: 30px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.navbar__section{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    left: 20px;
+    z-index: 1;
+    display: block;
+    text-align: center;
+    transform: translateY(-25px);
+}
+
+.navbar__section ul{
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    list-style: none;
+}
+
+.navbar__section a{
+    color: #2d1b69;
+    text-decoration: none;
+    background-color: white;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.navbar__section p{
+    font-size: 1rem;
+    color: white;
+}
+
+.navbar__section a:hover{
+    color: white;
+    background-color: #f1a0bb;
+    border: 1px  solid #f48fb1;
+    text-decoration:underline;
+    transition: all 0.3s ease; 
+}
+
+.btn__cv:hover{
+    background-color: #f1a0bb;
+    color: white;
+    text-decoration: underline;
+    transition: all 0.3s ease;
+}
+
+@media(min-width: 820px){
+    .navbar__present h1{
+        font-size: 5.5rem;
+    }
+
+    .navbar__section a{
+        font-size: 1rem;
+    }
+
+    .navbar__present p{
+        font-size: 2rem;
+    }
+
+    .btn__cv{
+        font-size: 2rem;
+    }
+
+    .navbar__section{
+        display: flex;
+    }
+
+
+}

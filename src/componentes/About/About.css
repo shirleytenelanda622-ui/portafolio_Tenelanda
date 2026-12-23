@@ -1,0 +1,95 @@
+.about{
+    text-align: center;
+}
+
+.about h2{
+    color: #2d1b69;
+    font-size: 2rem;
+    margin-left: -10rem;
+    font-family: 'Fredoka', sans-serif;
+}
+
+.about p{
+    padding-bottom: 1rem;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+.btn__gitHub{
+    background-color: #2d1b69;
+    color: white;
+    padding: 1rem;
+    border-radius: 999px;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn__gitHub:hover{
+    background-color: #9685d1;
+    color: black;
+    text-decoration: underline;
+    transition: all 0.3s ease;
+}
+
+.about__img{
+    display: none;
+}
+
+@media(min-width: 820px){
+    .about__container  h2{
+        font-size: 3.5rem;
+        margin-right: 2rem;
+        margin-bottom: 15px;
+    }
+
+    .about__container p{
+        margin-top: 0;
+        margin-bottom: 25px;
+    }
+    .about__img{
+        display: flex;
+    }
+
+    .about__img img{
+        max-width: 250px;
+        height: auto;
+        margin-top: 12px;
+    }
+
+    .about{
+        display: flex;
+        justify-content: space-between;
+    }
+}
+
+@media (min-width: 1559px) {
+  .about__container h2 {
+    margin-right: 30rem;
+  }
+
+  .about {
+    justify-content: space-between;
+  }
+
+  .about__img img{
+    max-width: 400px;
+  }
+}
+
+@media (min-width: 820px) {
+    .about__container {
+        flex: 1;
+    }
+
+    .about__container p {
+        font-size: 1.25rem;
+        max-width: 65ch;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .about__container h2 {
+        margin-left: 0;
+        margin-right: 0;
+    }
+}

@@ -1,0 +1,42 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Fondo -->
+  <rect width="64" height="64" rx="13" fill="#29183F"></rect>
+
+  <!-- Pantalla -->
+  <rect x="8" y="8" width="48" height="35" rx="4" fill="#E9A2F2"></rect>
+  <rect x="11" y="11" width="42" height="29" rx="2" fill="#21152F"></rect>
+
+  <!-- Barra superior -->
+  <rect x="14" y="14" width="4" height="4" fill="#FF8ECF"></rect>
+  <rect x="21" y="14" width="4" height="4" fill="#C18BFF"></rect>
+  <rect x="28" y="14" width="4" height="4" fill="#F8B5E8"></rect>
+
+  <!-- Código -->
+  <path d="M17 23H29V26H17Z" fill="#D78BFF"></path>
+  <path d="M17 29H25V32H17Z" fill="#FF91D5"></path>
+  <path d="M17 35H32V38H17Z" fill="#A78BFA"></path>
+
+  <!-- Símbolo de código -->
+  <path d="M39 23L34 28L39 33" fill="none" stroke="#FF9BD9" stroke-width="3"></path>
+  <path d="M45 23L50 28L45 33" fill="none" stroke="#FF9BD9" stroke-width="3"></path>
+
+  <!-- Base de la computadora -->
+  <path d="M5 44H59L53 54H11Z" fill="#D78BFF"></path>
+  <path d="M9 45H55L51 51H13Z" fill="#F6B5EB"></path>
+
+  <!-- Teclado -->
+  <g fill="#633B85">
+    <rect x="15" y="45" width="5" height="3" rx="1"></rect>
+    <rect x="22" y="45" width="5" height="3" rx="1"></rect>
+    <rect x="29" y="45" width="5" height="3" rx="1"></rect>
+    <rect x="36" y="45" width="5" height="3" rx="1"></rect>
+    <rect x="43" y="45" width="5" height="3" rx="1"></rect>
+  </g>
+
+  <!-- Touchpad -->
+  <rect x="27" y="49" width="10" height="2" rx="1" fill="#A56BD0"></rect>
+
+  <!-- Detalle inferior -->
+  <rect x="25" y="56" width="14" height="2" rx="1" fill="#F6B5EB"></rect>
+</svg>
